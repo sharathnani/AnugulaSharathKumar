@@ -9,7 +9,7 @@
 🔹 Passionate about **DevOps, Cloud, and Open Source Contributions**  
 ---
 
-## 🔧 Tech Stack & Expertise  ![tech](https://imgur.com/RknLHXQ.png)
+## 🔧 Tech Stack & Expertise 
 
 | ☁️ Cloud & Platforms | 🔧 DevOps & CI/CD | 🐳 Containers & Orchestration | 📊 Monitoring & Infra | 🚀 IaC & Automation | 🛠️ Configuration Management |
 |----------------|----------------|----------------|----------------|----------------|-----------------------------|
