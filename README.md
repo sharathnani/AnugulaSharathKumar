@@ -48,7 +48,8 @@ I actively contribute to **DevOps, Cloud, and Automation** projects.
 
 📩 **Reach out to me:**  
 - 🔗 **LinkedIn:** (https://www.linkedin.com/in/sharath-kumar-anugula-190832174/)  
-- 💻 **GitHub:** (https://github.com/sharathnani/AnugulaSharathKumar)    
+- 💻 **GitHub:** (https://github.com/sharathnani/AnugulaSharathKumar)  
+   🔗 **Portfolio:** (https://anugulasharathkumar-portfolio.netlify.app/)
 
 🚀 **Follow me on GitHub** and let's innovate together 🎯
 
